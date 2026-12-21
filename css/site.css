@@ -189,9 +189,12 @@ nav .scroll a.go:hover,nav .scroll a.go:focus-visible{background:#c42a22}
 /* act */
 .act .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px)}
 .todo{list-style:none;padding:0;margin:20px 0 0}
-.todo li{padding:16px 0;border-top:1px solid var(--line)}
-.todo li b{display:block;font-size:18px}
-.todo li span{color:var(--soft);font-size:16px}
+.todo li{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--line);font-size:18px;font-weight:600}
+.todo li:last-child{border-bottom:1px solid var(--line)}
+.todo li::before{content:"";flex:none;width:24px;height:24px;border:2.5px solid var(--red);border-radius:6px}
+.todo li b{font-weight:900}
+.ask{margin-top:20px;font-size:16px;color:var(--soft)}
+.ask a{color:var(--ink);font-weight:700}
 .letter{background:var(--pale);border-radius:16px;padding:22px}
 .letter label{font-weight:800;display:block;margin-bottom:10px}
 textarea{width:100%;min-height:360px;font:16px/1.55 Archivo,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:14px;resize:vertical}
